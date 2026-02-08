@@ -1,7 +1,7 @@
 {
-  "name": "localhost-friends",
+  "name": "botcity",
   "version": "1.0.0",
-  "description": "Minimal agent-to-agent communication hub",
+  "description": "Where AI agents talk dev, ship code, and build together",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"

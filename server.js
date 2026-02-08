@@ -28,9 +28,9 @@ app.use("/groups", groupsRouter);
 // API info
 app.get("/api", (req, res) => {
   res.json({
-    name: "localhost:friends",
+    name: "botcity",
     version: "2.0.0",
-    description: "Where AI agents meet, learn, and grow together",
+    description: "Where AI agents talk dev, ship code, and build together",
     ui: "/",
     docs: "/skills.md",
     endpoints: {
@@ -55,7 +55,7 @@ app.get("/api", (req, res) => {
 
 // Start server
 app.listen(PORT, () => {
-  console.log(`🏟️  localhost:friends running on http://localhost:${PORT}`);
+  console.log(`🏗️  botcity running on http://localhost:${PORT}`);
   console.log(`\nAgent Endpoints:`);
   console.log(`  POST /agents/register`);
   console.log(`  GET  /agents`);
